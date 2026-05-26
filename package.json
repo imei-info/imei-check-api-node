@@ -1,0 +1,35 @@
+{
+  "name": "imei-info",
+  "version": "5.0.0",
+  "description": "Official Node.js B2B SDK for the IMEI.info API v5. High-performance, fully typed, supports both instant synchronous and asynchronous checks.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "imei",
+    "imei-check",
+    "blacklist",
+    "carrier-lock",
+    "apple-specs",
+    "imei.info",
+    "b2b-api"
+  ],
+  "author": "IMEI.info",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

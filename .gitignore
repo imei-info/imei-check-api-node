@@ -1,0 +1,26 @@
+# Dependency directory
+node_modules/
+
+# Compiled JavaScript output
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# IDE settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS systems
+.DS_Store
+Thumbs.db
