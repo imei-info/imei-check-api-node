@@ -5,14 +5,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D18.0.0-blue.svg?style=flat-square)](https://nodejs.org/)
 
-The official, production-ready B2B Node.js & TypeScript integration library for the **IMEI.info API v5**.
+The official, production-ready B2B Node.js & TypeScript integration library for the **IMEI.info API v5** — the ultimate global **IMEI checker API** for developers.
 
-Integrate the industry-leading **IMEI CHECK API** into your modern JavaScript/TypeScript backend, SaaS platforms, wholesale portals, or ERP solutions. Retrieve precise technical specifications, check Carrier Lock (SIM lock) statuses, verify iCloud/FRP statuses, and scan global blacklist databases in real-time.
+Integrate the industry-leading **IMEI check API** into your modern JavaScript/TypeScript backend, SaaS platforms, wholesale portals, or high-volume wholesale ERP solutions. Perform instant **IMEI check** and **IMEI lookup** requests to retrieve comprehensive device specifications from our global **TAC (Type Allocation Code)** and **TAC database**. Verify real-time **blacklist check** and **blacklist status (carrier lock, phone block)**, retrieve Find My iPhone **iCloud check** details, and identify **FRP bypass status (Google Factory Reset Protection)** instantly to automate your mobile trade-in, e-commerce, or recycling workflows.
 
 ---
 
-## ⚡ Key Features
+## ⚡ Supported IMEI Check API Features & Services
 
+In the modern mobile wholesale, recycling, and e-commerce industry, reliable **IMEI check** automation and live device verification are business-critical. This lightweight B2B library was engineered from the ground up to solve common integration headaches:
+
+* **Instant Blacklist & Carrier Verification**: Query global databases to check GSMA status, perform a **blacklist check** or discover a device's exact **blacklist status (carrier lock, phone block)**.
+* **Apple & Android Security Lock Checking**: Instantly execute an **iCloud check** to find Find My iPhone status, or verify **FRP bypass status (Google Factory Reset Protection)** to prevent locked device trade-ins.
+* **TAC Identification**: Query our high-performance **TAC (Type Allocation Code)** catalog to match device model names, brands, and technical specs automatically from the official **TAC database**.
 * **Strict TypeScript Support**: 100% strongly typed data models (`ImeiCheckResponse`) and Enums (`BlacklistStatus`). Zero `any` usage.
 * **Modern Async/Await API**: Fully non-blocking, Promise-based I/O using high-performance `axios` underneath.
 * **Dual Request Architecture**: 
